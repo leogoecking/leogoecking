@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript"/>
   <img src="https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript"/>
   <img src="https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Ruby_on_Rails-000?style=for-the-badge&logo=rubyonrails"/>
+  <img src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux"/>
   <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git"/>
 </p>
