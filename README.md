@@ -1,54 +1,66 @@
-<h1 align="center">👋 Olá, eu sou o Goecking</h1>
-
 <p align="center">
-  💻 Future dev fullstack  🇧🇷
+  <img src="assets/banner.svg" alt="Leandro Goecking — Software, DevOps & Automation" width="100%" />
 </p>
 
----
-
-## ⚡ Tech Stack
-
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript"/>
-  <img src="https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript"/>
-  <img src="https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Ruby_on_Rails-000?style=for-the-badge&logo=rubyonrails&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git"/>
+  <a href="https://github.com/leogoecking">GitHub</a> ·
+  <a href="#featured-projects">Projetos em destaque</a>
 </p>
 
----
+## About me
 
-## 📊 Stats
+Graduado em **Análise e Desenvolvimento de Sistemas**, com experiência em suporte ERP, infraestrutura de redes e monitoramento.
+
+Desenvolvo projetos que conectam software, automação e inteligência artificial, com atenção à qualidade, confiabilidade e resolução de problemas reais.
+
+```text
+goecking@linux:~$ whoami
+Leandro Goecking
+
+goecking@linux:~$ cat interests.txt
+Software Engineering
+DevOps & Infrastructure
+QA & Test Automation
+Artificial Intelligence
+```
+
+## Featured projects
+
+### Vizin
+
+[![Vizin — mundo virtual social em pixel art isométrica](assets/vizin.svg)](https://github.com/leogoecking/Vizin)
+
+Mundo virtual social multiplayer em pixel art isométrica, com avatares, exploração e interação social.
+
+`TypeScript` · `PixiJS` · `Cloudflare Workers`
+
+**[Experimentar a alpha](https://colai.vizin.workers.dev/)** · [Código-fonte](https://github.com/leogoecking/Vizin)
+
+*Alpha experimental destinada a maiores de 18 anos.*
+
+### Situs
+
+[![Situs — software de engenharia imobiliária](assets/situs.svg)](https://situs-3go0.onrender.com/entrar)
+
+Plataforma web de engenharia imobiliária para levantamentos de campo, dados geoespaciais e documentação técnica.
+
+`Rust` · `Web` · `Geospatial Engineering`
+
+**[Acessar o site](https://situs-3go0.onrender.com/entrar)** · Acesso restrito a contas autorizadas. Repositório privado.
+
+## Technical toolkit
+
+Tecnologias utilizadas em projetos, experiências profissionais e estudos.
+
+| Área | Tecnologias |
+| --- | --- |
+| Languages & Development | `TypeScript` · `JavaScript` · `Python` · `Rust` · `C#` · `React` · `Node.js` |
+| Infrastructure & DevOps | `Linux` · `Docker` · `Git` · `GitHub Actions` · `Nginx` |
+| Databases & Observability | `PostgreSQL` · `Firebird` · `SQLite` · `Zabbix` · `Grafana` |
+
+---
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=leogoecking&show_icons=true&theme=tokyonight"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leogoecking&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-## 🚀 Sobre
-
-- 🔧 Suporte de sistemas
-- 📚 Estudando programação na prática
-- 🎯 Objetivo: Dev fullstack
-
----
-
-## 📫 Contato
-
-<p align="center">
-  <a href="https://github.com/leogoecking>
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⚡ Sempre evoluindo com projetos reais
+  <strong>Learn. Build. Improve. Repeat.</strong><br />
+  <sub>Linux · Coffee · Code</sub>
 </p>
