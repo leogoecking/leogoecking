@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Leandro Goecking</title>
+  <desc id="desc">Software, DevOps e automação. Identidade visual em vermelho e preto.</desc>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#241013"/><stop offset=".55" stop-color="#161616"/><stop offset="1" stop-color="#090909"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#F5F5F5" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="298" rx="12" fill="url(#bg)" stroke="#333"/>
+  <rect x="2" y="2" width="956" height="296" rx="11" fill="url(#grid)"/>
+  <path d="M780 2h35L665 298h-35z" fill="#DC2626" opacity=".10"/>
+  <path d="M845 2h9L704 298h-9z" fill="#DC2626" opacity=".36"/>
+  <path d="M915 2h43v296H765z" fill="#DC2626" opacity=".055"/>
+  <rect x="2" y="24" width="5" height="252" rx="2" fill="#DC2626"/>
+  <g font-family="monospace" font-size="15">
+    <text x="32" y="39" fill="#F87171">~/leogoecking</text>
+    <circle cx="901" cy="32" r="4" fill="#DC2626"/><circle cx="918" cy="32" r="4" fill="#777"/><circle cx="935" cy="32" r="4" fill="#444"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="480" y="102" font-size="17" letter-spacing="6" fill="#F87171">HELLO, WORLD.</text>
+    <text x="480" y="157" font-size="46" font-weight="700" letter-spacing="2" fill="#F5F5F5">LEANDRO GOECKING</text>
+    <text x="480" y="191" font-size="17" letter-spacing="3" fill="#D4D4D4">SOFTWARE · DEVOPS · AUTOMATION</text>
+    <rect x="440" y="216" width="80" height="3" rx="1.5" fill="#DC2626"/>
+    <text x="480" y="251" font-size="16" fill="#B8B8B8" font-family="monospace">Build with purpose. Evolve without limits.</text>
+  </g>
+</svg>
